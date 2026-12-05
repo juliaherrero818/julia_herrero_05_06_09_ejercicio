@@ -1,0 +1,2 @@
+2026-12-05 18:26:39,825 - INFO - Acceso a la página principal
+2026-12-05 18:26:49,171 - INFO - Acceso a la ruta secreta
